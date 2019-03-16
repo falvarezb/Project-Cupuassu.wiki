@@ -26,9 +26,6 @@ No path has been found for the following squares: **(1,2), (1,4), (2,3), (3,4)**
 
 According to this result, the solutions of the squares alternate between solution-no solution, starting with solution at (1,1).
 
-## Square (1,1)
-
-Details of efforts to find [(1,1) paths](https://github.com/falvarezb/Project-Cupuassu/wiki/Square-(1,1)-on-7x7)
 
 ## Square (1,2)
 
