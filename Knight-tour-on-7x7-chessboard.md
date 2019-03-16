@@ -24,7 +24,7 @@ List((2,4), (1,6), (3,7), (2,5), (1,7), (3,6), (5,7), (7,6), (6,4), (7,2), (5,1)
 
 No path has been found for the following squares: **(1,2), (1,4), (2,3), (3,4)**.
 
-According to this result, the solutions of the squares alternate between solution-no solution, starting with solution at (1,1).
+According to this result, the solutions of the squares alternate between solution-no solution, starting with solution at (1,1). In other words, only squares of the same colour as (1,1) have solution.
 
 
 ## Square (1,2)
