@@ -1,6 +1,6 @@
-Trying to find at least one path from every square. Given the symmetry of the chessboard, in reality it is enough to calculate just the paths of an octant of the board. In the case of a 7x7 board, the octant is formed of 10 elements: (1,1), (1,2), (1,3), (1,4), (2,2), (2,3), (2,4), (3,3), (3,4), (4,4).
+In order to find some path from every square, and given the symmetry of the chessboard, in reality it is enough to calculate just the paths of an octant of the board. In the case of a 7x7 board, the octant is formed of 10 elements: (1,1), (1,2), (1,3), (1,4), (2,2), (2,3), (2,4), (3,3), (3,4), (4,4).
 
-Below there is a list of the path found for some elements of the octant:
+Below there is a list of the path found for some elements of the octant using a depth-first search algorithm with backtracking:
 
 ```
 List((1,1), (3,2), (1,3), (2,1), (4,2), (6,1), (7,3), (6,5), (7,7), (5,6), (3,7), (1,6), (2,4), (1,2), (3,1), (5,2), (7,1), (6,3), (7,5), (6,7), (4,6), (2,7), (1,5), (3,6), (1,7), (2,5), (3,3), (1,4), (2,6), (4,7), (6,6), (7,4), (5,5), (7,6), (5,7), (4,5), (6,4), (7,2), (5,1), (4,3), (2,2), (3,4), (5,3), (4,1), (6,2), (5,4), (3,5), (2,3), (4,4))
