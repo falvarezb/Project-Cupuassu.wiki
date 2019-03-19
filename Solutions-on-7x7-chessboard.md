@@ -43,4 +43,5 @@ In order to maximise the rate of non-Warnsdorff solutions found, we can permute 
 
 The list of possible moves is (2, 1), (1, 2), (-1, 2), (-2, 1), (-2, -1), (-1, -2), (1, -2), (2, -1) and therefore there are 8! (40320) permutations. Thus, this is the maximum number of solutions that can be found with this method.
 
-The motivation behind this method is that, when using the regular backtracking algorithm, the Knight can get stuck in a branch of the possible paths for a long time before finding any solution. By using the permutation rotation method, we force the Knight to try different branches at the same time.
+The motivation behind this method is that, when using the regular backtracking algorithm, the Knight can get stuck in a branch of the possible paths for a long time before finding any solution. By using the permutation rotation method, the Knight is forced to try different branches at the same time. It's also possible to find repeated solutions.
+
